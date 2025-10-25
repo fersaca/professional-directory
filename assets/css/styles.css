@@ -1,0 +1,413 @@
+/*--------AQUI ABAJO ESTARAN TODOS LOS CODIGOS CSS PARA CADA CODIGO-----------*/
+
+/*--------AQUI ABAJO ESTA EL DISEÑO PARA shortcodes.php / Lista y Perfil -----------*/
+/* Estilo para el contenedor principal */
+#pd-professionals-container {
+    font-family: 'Inter', sans-serif;
+    color: #333333; /* Color primario para textos */
+    background-color: #f9f9f9; /* Fondo claro */
+    padding: 40px 20px; /* Espaciado interno */
+    border-radius: 10px; /* Ajustado según radio de UI Kit */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+    text-transform: none; /* Evita que el texto se transforme en mayúsculas */
+}
+
+/* Estilo para el formulario de filtros */
+#pd-filters-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+#pd-filters-form input[type="text"],
+#pd-filters-form select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    font-size: 16px;
+    line-height: 1.5;
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    text-transform: none; /* Evita que el texto se convierta en mayúsculas */
+}
+
+/* Botón de filtros */
+#pd-filters-form button {
+    padding: 12px 24px;
+    background-color: #f0ac0c;
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: none; /* Evita que el texto se convierta en mayúsculas */
+}
+
+#pd-filters-form button:hover {
+    background-color: #ef8903;
+    transform: scale(1.05);
+}
+
+/* Estilo para la lista de profesionales */
+#pd-professionals-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Estilo para las tarjetas individuales */
+.pd-professional-card {
+    flex: 1 1 calc(25% - 20px); /* Ahora ocupa el 25% del ancho */
+    max-width: calc(25% - 20px);
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+    padding: 20px;
+    text-transform: none; /* Evita mayúsculas automáticas */
+}
+
+.pd-professional-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsividad */
+@media (max-width: 1024px) {
+    .pd-professional-card {
+        flex: 1 1 calc(33.33% - 20px); /* 3 por fila en tablets */
+        max-width: calc(33.33% - 20px);
+    }
+}
+
+@media (max-width: 768px) {
+    .pd-professional-card {
+        flex: 1 1 calc(50% - 20px); /* 2 por fila en pantallas más pequeñas */
+        max-width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .pd-professional-card {
+        flex: 1 1 100%; /* 1 por fila en móviles */
+        max-width: 100%;
+    }
+}
+
+/* Imagen del profesional */
+.pd-professional-card img.pd-profile-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-bottom: 1px solid #dddddd;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Información del profesional */
+.pd-professional-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.pd-professional-info h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333333;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 10px;
+    text-transform: none; /* Evita mayúsculas */
+}
+
+.pd-professional-info p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #666666;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    text-transform: none; /* Evita mayúsculas */
+}
+
+/* Botones de la tarjeta */
+.pd-professional-info a.button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #f0ac0c;
+    color: #ffffff;
+    border-radius: 30px;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+    text-transform: none; /* Evita mayúsculas */
+}
+
+.pd-professional-info a.button:hover {
+    background-color: #ef8903;
+    transform: scale(1.05);
+}
+
+/* Estilo para el perfil del profesional */
+.pd-professional-profile {
+    font-family: 'Inter', sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.pd-professional-profile h2 {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 20px;
+    text-transform: none; /* Evita mayúsculas */
+}
+
+.pd-professional-profile h3 {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 20px;
+    text-transform: none; /* Evita mayúsculas */
+}
+
+.pd-professional-profile p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding-bottom: initial;
+}
+
+/* Botón estándar */
+.pd-professional-profile .button {
+    display: inline-block;
+    margin: 10px 5px;
+    padding: 12px 24px;
+    background-color: #ef8903;
+    color: #ffffff;
+    border-radius: 30px;
+    font-size: 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700 !important;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    border: groove;
+    text-transform: none;
+}
+
+.pd-professional-profile .button:hover {
+    background-color: #f0ac0c;
+    transform: scale(1.05);
+}
+
+/* Botón de Volver */
+#back-button {
+    background-color: #f0ac0c;
+    text-transform: none;
+}
+
+#back-button:hover {
+    background-color: #ef8903;
+}
+
+/* Botón de Contactar */
+#contact-button {
+    background-color: #f0ac0c;
+    text-transform: none;
+}
+
+#contact-button:hover {
+    background-color: #ef8903;
+}
+
+/*--------AQUI ABAJO ESTA EL DISEÑO PARA shortcodes.php / Formulario para contactar -----------*/
+#pd-contact-form {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: 20px auto;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#pd-contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+#pd-contact-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #ef8903;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#pd-contact-form button {
+    display: inline-block;
+    width: 100%;
+    padding: 12px 24px;
+    background-color: #ef8903;
+    color: #ffffff;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    border: groove;
+    text-transform: none;
+    border: 2px solid #d17602;
+}
+
+#pd-contact-form button:hover {
+    background-color: #d17602;
+    transform: scale(1.05);
+}
+
+
+/*--------AQUI ABAJO ESTA EL DISEÑO PARA shortcodes.php / Formulario de registro -----------*/
+/* Estilo general del formulario */
+#pd-registration-form {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9f9f9; /* Fondo claro */
+    padding: 40px;
+    border-radius: 10px; /* Radio según UI Kit */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+    max-width: 500px;
+    margin: 0 auto; /* Centrar formulario */
+}
+
+/* Estilo de las etiquetas */
+#pd-registration-form label {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 500; /* Subtítulos - Montserrat intermedio */
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+/* Estilo de los inputs y textarea */
+#pd-registration-form input[type="text"],
+#pd-registration-form input[type="email"],
+#pd-registration-form input[type="file"],
+#pd-registration-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #cccccc;
+    border-radius: 10px; /* Radio acorde al UI Kit */
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+    color: #333333;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    transition: border 0.3s ease-in-out;
+}
+
+#pd-registration-form textarea {
+    resize: vertical; /* Permitir ajuste vertical */
+    height: 100px;
+}
+
+/* Efecto al enfocar los inputs */
+#pd-registration-form input:focus,
+#pd-registration-form textarea:focus {
+    border-color: #f0ac0c;
+    outline: none;
+}
+
+/* Botón de registro */
+#pd-registration-form button {
+    display: block;
+    width: 100%;
+    padding: 12px 24px;
+    background-color: #f0ac0c; /* Color inactivo */
+    color: #ffffff;
+    border: none;
+    border-radius: 30px; /* Radio de botones según UI Kit */
+    font-size: 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700 !important; /* Botones - Montserrat intermedio */
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    text-align: center;
+    text-transform: none;
+}
+
+#pd-registration-form button:hover {
+    background-color: #ef8903; /* Hover */
+    transform: scale(1.05);
+}
+
+/* Responsividad para pantallas más pequeñas */
+@media (max-width: 768px) {
+    #pd-registration-form {
+        padding: 30px;
+    }
+}
+
+img.pd-profile-image {
+    max-width: 550px !important;
+}
+
+/*Provincia y selectores de servicio*/
+/* Aplicar estilo solo a los select específicos */
+/* Aplicar estilo solo a los select específicos dentro del formulario */
+#service_mode,
+#location_fields select,
+#neighborhood_input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #cccccc;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+    color: #333333;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    transition: border 0.3s ease-in-out;
+    appearance: none; /* Ocultar el estilo nativo en algunos navegadores */
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="%23333333"><path d="M7 10l5 5 5-5z"/></svg>'); 
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 18px;
+    cursor: pointer;
+}
+
+/* Estilo al enfocar */
+#service_mode:focus,
+#location_fields select:focus,
+#neighborhood_input:focus {
+    border-color: #f0ac0c;
+    outline: none;
+}
+
+
+
